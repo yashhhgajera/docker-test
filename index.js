@@ -4,7 +4,12 @@ const port = 3000
 
 app.get('/', (req, res) => {
   res.json(
-    { message: 'Hello World!' }
+    {
+        "message": "Hello World!",
+        "name": "Yash",
+        "version": "1.0.0",
+        "description": "This is a sample Node.js application running in Docker."
+    }
   )
 })
 
